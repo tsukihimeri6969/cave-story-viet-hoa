@@ -12,7 +12,7 @@ A full fan translation of *Cave Story* into Vietnamese, built on top of
 - A copy of **Cave Story** game data. This patch contains **no original game
   assets**, so you need to supply your own legitimate copy.
 - A build of **CSE2** that can display Vietnamese text (UTF-8 and a font with
-  Vietnamese glyphs). [download here]((https://drive.google.com/drive/folders/1YkY2EeP-QUamRrZqQdHutqFkUsDpb3ls?usp=sharing))
+  Vietnamese glyphs). [download here](https://drive.google.com/drive/folders/1YkY2EeP-QUamRrZqQdHutqFkUsDpb3ls?usp=sharing)
 
 
 ## Notes for translators and modders
